@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/hanoi_cli.dir/main.cpp.o CMakeFiles/hanoi_cli.dir/SolveHanoi.cpp.o -o hanoi_cli
